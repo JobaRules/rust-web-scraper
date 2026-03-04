@@ -3,6 +3,8 @@
 
 Este projeto é um web scraper simples escrito em Rust que extrai os dez primeiros títulos dos resultados de busca do Bing com base em uma consulta fornecida pelo usuário. Os resultados são então formatados em JSON.
 
+> Projeto de estudo pessoal, desenvolvido exclusivamente para aprendizado e prática de arquitetura/boas práticas de backend.
+
 ## Estrutura do Projeto
 
 ```

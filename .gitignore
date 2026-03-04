@@ -1,0 +1,21 @@
+
+# Ignorar artefatos de compilação e arquivos de sistema
+/target
+
+# Ignorar arquivos de sistema do macOS e arquivos de ambiente
+/.DS_Store
+
+# Ignorar arquivos de configuração do ambiente e editores
+/.env
+
+# Ignorar configurações do Visual Studio Code
+/.vscode
+
+# Ignorar todos os arquivos e pastas, exceto a pasta 'src'
+.*
+*
+!src/
+!src/**
+!Cargo.toml
+!README.md
+!.gitignore
